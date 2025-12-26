@@ -1,0 +1,5 @@
+name: EssentialGProxyBungee
+version: '1.0'
+main: net.guythatlives.essentialGProxyBungee.EssentialGProxyBungee
+author: GuyThatLives
+description: The official EssentialGProxy plugin made for Bungeecord by GuyThatLives (any code or references may include nickname "GuyThatCodes")
